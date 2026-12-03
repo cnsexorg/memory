@@ -1,0 +1,22 @@
+{
+  "name": "忆 · 山有木",
+  "short_name": "忆",
+  "description": "忆之门：悼亡、遗物、墓园、后代、传说与故地。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#5f7358",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
